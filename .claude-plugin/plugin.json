@@ -3,8 +3,21 @@
   "displayName": "Aion Compare",
   "version": "0.1.0",
   "description": "Compara a presença digital de uma empresa brasileira com três concorrentes da mesma cidade, em dez pontos, e diz o que resolver primeiro. Usa só informação pública, com o link de cada fonte.",
-  "author": { "name": "Aion Soluções", "url": "https://aionsolucoes.com" },
+  "author": {
+    "name": "Aion Soluções",
+    "url": "https://aionsolucoes.com"
+  },
   "homepage": "https://aionsolucoes.com",
   "license": "MIT",
-  "keywords": ["brasil", "pequenas empresas", "concorrentes", "presença digital", "marketing local"]
+  "keywords": [
+    "brasil",
+    "pequenas empresas",
+    "concorrentes",
+    "presença digital",
+    "marketing local"
+  ],
+  "repository": "https://github.com/Gbrendell/aion-compare",
+  "documentationUrl": "https://github.com/Gbrendell/aion-compare#readme",
+  "supportUrl": "https://github.com/Gbrendell/aion-compare/issues",
+  "privacyPolicyUrl": "https://aionsolucoes.com/privacidade"
 }
