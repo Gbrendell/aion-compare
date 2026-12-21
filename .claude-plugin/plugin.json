@@ -1,0 +1,10 @@
+{
+  "name": "aion-compare",
+  "displayName": "Aion Compare",
+  "version": "0.1.0",
+  "description": "Compara a presença digital de uma empresa brasileira com três concorrentes da mesma cidade, em dez pontos, e diz o que resolver primeiro. Usa só informação pública, com o link de cada fonte.",
+  "author": { "name": "Aion Soluções", "url": "https://aionsolucoes.com" },
+  "homepage": "https://aionsolucoes.com",
+  "license": "MIT",
+  "keywords": ["brasil", "pequenas empresas", "concorrentes", "presença digital", "marketing local"]
+}
