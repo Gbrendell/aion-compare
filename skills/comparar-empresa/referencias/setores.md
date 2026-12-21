@@ -1,6 +1,6 @@
 # Dez pontos por setor
 
-As faixas são uma régua prática para começar a conversa. Não são regra de mercado. Os pontos marcados com (por dentro) não dão para ver de fora: ficam ⚪ até a pessoa responder.
+As faixas são uma régua prática para começar a conversa. Não são regra de mercado. Os seis primeiros pontos se veem de fora e entram na tabela. Os quatro marcados com (por dentro) viram perguntas. Quem tem o principal do 🟢 e falta uma parte recebe 🟡.
 
 ## Lista geral
 
@@ -12,8 +12,8 @@ As faixas são uma régua prática para começar a conversa. Não são regra de 
 | 4. Avaliações | Nota 4,7 ou mais, com quantidade parecida com a dos concorrentes | Nota abaixo de 4 ou bem menos avaliações |
 | 5. Resposta às avaliações | Críticas recentes respondidas com educação | Críticas à vista sem resposta |
 | 6. Contato fácil | WhatsApp ou telefone visível logo na abertura do site | Só formulário, ou contato escondido |
-| 7. Rede social | Publicou nos últimos 30 dias | Parada há mais de 60 dias |
-| 8. Anúncio | No ar na Biblioteca de Anúncios da Meta ou na Central de Transparência do Google | Só marque se a pessoa disser que anuncia e nada aparecer |
+| 7. Volta a falar (por dentro) | Todo interessado recebe novo contato | Ninguém volta a falar |
+| 8. Anúncio (por dentro) | Anuncia e sabe quanto custa cada contato | Anuncia sem acompanhar, ou parou sem saber por quê |
 | 9. Tempo de resposta (por dentro) | Responde em minutos | Responde no dia seguinte |
 | 10. Origem do cliente (por dentro) | Sabe de onde veio cada venda | Não sabe |
 
@@ -27,7 +27,7 @@ As faixas são uma régua prática para começar a conversa. Não são regra de 
 | 4. Avaliações | 4,8 ou mais, com quantidade parecida com a dos concorrentes | Nota abaixo de 4 ou bem menos avaliações |
 | 5. Resposta às críticas | Respondidas sem confirmar que a pessoa é paciente | Sem resposta, ou resposta que expõe o paciente |
 | 6. Contato fácil | WhatsApp ou horário para marcar logo na abertura | Só formulário, ou contato escondido |
-| 7. Anúncio | No ar | Só marque se a pessoa disser que anuncia e nada aparecer |
+| 7. Anúncio (por dentro) | Anuncia e sabe quanto custa cada contato | Anuncia sem acompanhar, ou parou sem saber por quê |
 | 8. Tempo de resposta (por dentro) | Minutos, também à noite | No dia seguinte |
 | 9. Confirmação de visita (por dentro) | Avisos antes da consulta e lista de espera | Ninguém confirma |
 | 10. Orçamento parado (por dentro) | Alguém volta a falar, com data marcada | Ninguém volta |
@@ -44,7 +44,7 @@ As faixas são uma régua prática para começar a conversa. Não são regra de 
 | 4. Página do carro | Dez fotos ou mais, preço e histórico | Poucas fotos ou "consulte" no lugar do preço |
 | 5. Avaliações | 4,7 ou mais, com quantidade parecida com a dos concorrentes | Nota abaixo de 4 ou bem menos avaliações |
 | 6. Resposta às críticas | Críticas recentes respondidas | Críticas à vista sem resposta |
-| 7. Anúncio | No ar, com carro do estoque | Só marque se a pessoa disser que anuncia e nada aparecer |
+| 7. Anúncio (por dentro) | Anuncia e sabe quanto custa cada contato | Anuncia sem acompanhar, ou parou sem saber por quê |
 | 8. Tempo de resposta (por dentro) | Minutos, também no sábado | No dia seguinte |
 | 9. Volta a falar (por dentro) | Todo interessado recebe novo contato | Fica por conta do vendedor |
 | 10. Carro parado (por dentro) | Sabe quantos passaram de 60 dias e tem plano | Nunca contou |

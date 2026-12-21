@@ -29,15 +29,21 @@ Guarde a busca usada e o link de cada uma. Se a pessoa indicar os concorrentes, 
 
 Leia `referencias/setores.md` e use a lista do setor. Setor fora da lista usa a lista geral.
 
-Olhe os mesmos pontos, do mesmo jeito, nas quatro empresas. Para cada ponto, marque:
+Olhe os mesmos pontos, do mesmo jeito, nas quatro empresas. Use só a busca e a leitura de páginas, sem chamar outros conectores da pessoa. Para cada ponto visto de fora, marque:
 
 - 🟢 bom: você viu e está bem.
-- 🔴 a melhorar: você viu e está fraco ou faltando.
+- 🟡 em parte: você viu, tem o principal e falta algo.
+- 🔴 a melhorar: você viu e bate com a coluna 🔴 da lista do setor.
 - ⚪ não conferido: não abriu, não apareceu na busca ou só a empresa sabe.
 
 Regras da leitura:
 
 - 🔴 exige ter visto o problema. Não achar na busca é ⚪. "Não encontrei o Instagram" é diferente de "não tem Instagram".
+- Botão de WhatsApp, mapa, foto e estoque muitas vezes carregam depois da página e não aparecem na leitura. Se você não encontrou um desses, marque ⚪ e escreva "não encontrei na leitura".
+- Antes de marcar 🔴 em um ponto da empresa da pessoa, abra de novo a página e confirme.
+- Frase entre aspas é cópia exata da página. Se não tiver certeza das palavras, conte com as suas, sem aspas.
+- Reclamação só entra se você abriu a página dela. Se apareceu apenas no resumo da busca, não conte o conteúdo: pergunte no fim se a pessoa acompanha aquele site.
+- Quando a empresa tiver mais de uma loja, olhe todos os endereços antes de dizer que um dado está errado.
 - Nota e quantidade de avaliações só entram com a fonte e a data da consulta. O número que aparece no trecho da busca pode estar velho: diga isso.
 - Posição em busca muda por pessoa e por lugar. Escreva "nas buscas que fiz", nunca "você está em 5º no Google".
 - Velocidade de site só com medição feita. Sem medição, ⚪.
@@ -47,7 +53,7 @@ Regras da leitura:
 
 ## 4. Pontos que só a empresa sabe
 
-Parte dos pontos acontece por dentro (tempo de resposta, retorno de orçamento, origem do cliente). Eles entram como ⚪ e viram perguntas no fim. Se a pessoa responder, atualize a tabela.
+A lista do setor tem seis pontos vistos de fora e quatro de dentro (anúncio, tempo de resposta, retorno e outros). Os de dentro não entram na tabela: viram as perguntas do fim. Se a pessoa responder, mostre a tabela de novo com eles, só na coluna dela.
 
 ## 5. Escrever o resultado
 
@@ -73,8 +79,8 @@ Use este formato, sem acrescentar seções:
 2. ...
 3. ...
 
-## Para fechar os pontos que faltam
-[até 4 perguntas curtas]
+## Os quatro pontos que só você sabe
+[os quatro pontos de dentro da lista do setor, cada um como pergunta curta]
 
 **Como foi feito:** consulta em [data], buscas usadas: [buscas]. [o que não abriu]
 ```
@@ -89,5 +95,6 @@ Use este formato, sem acrescentar seções:
 
 - Cada 🟢 e 🔴 da empresa da pessoa tem um link que você abriu nesta conversa.
 - Nenhum 🔴 veio de algo que apenas não apareceu.
-- As três ações saem da tabela.
+- Marcas iguais querem dizer a mesma coisa nas quatro colunas.
+- As três ações saem da tabela ou de uma página que você abriu.
 - As quatro empresas foram olhadas nos mesmos pontos.

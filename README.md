@@ -4,9 +4,10 @@ Compara a sua empresa com três concorrentes da mesma cidade e mostra o que reso
 
 ## O que você recebe
 
-- Uma tabela com dez pontos, na sua empresa e em três concorrentes.
+- Uma tabela com seis pontos vistos de fora, na sua empresa e em três concorrentes.
 - O que já está bom e o que os concorrentes fazem e você não.
 - Três ações para resolver primeiro.
+- Quatro perguntas sobre o que só você sabe, para fechar os dez pontos.
 - O link das páginas consultadas, para você conferir.
 
 O que não deu para verificar aparece como "não conferido", e não como defeito. Há listas próprias para clínicas odontológicas e lojas de carros usados, e uma lista geral para os outros setores.
